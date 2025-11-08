@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Verdana, sans-serif;
+}
+
+.bigbox {
+  display: flex;
+  width: 100%;
+}
+
+
+.box1 {
+  width: 19%;
+  height: 100vh;
+  background-color: rgb(244, 86, 186);
+  position: fixed;
+  top: 0;
+  left: 0;
+  overflow-y: auto;
+  text-align: center;
+}
+
+
+.box2 {
+  width: 81%;
+  margin-left: 19%; 
+  background-color: rgb(248, 248, 246);
+  padding: 30px;
+  min-height: 200vh; 
+}
+
+
+#myimg {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  border: 5px solid rgb(245, 166, 213);
+  outline: 10px solid rgb(249, 120, 193);
+  margin-top: 30px;
+  position: relative;
+  top: 90px;
+}
+
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  position: relative;
+  top: 90px;
+}
+
+.menu li {
+  margin: 20px 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: black;
+}
+
+
+#myh1 {
+  font-size: 60px;
+  color: black;
+}
+
+
+.myfacebook {
+  background-color: rgb(74, 74, 80);
+  border-radius: 25px;
+  color: aliceblue;
+  padding: 15px;
+  margin-right: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.myfacebook:hover {
+  background-color: rgb(237, 77, 171);
+}
+
+h4 {
+  color: gray;
+}
+
+
+html{
+  scroll-behavior: smooth;
+}
+
+.EXP{
+  margin-top: 80px;     
+}
